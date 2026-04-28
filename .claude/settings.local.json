@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python notes.py ml_basics.txt)",
+      "Bash(python questions.py)",
+      "Bash(python -c \"import notes, rag, llm, quiz, grader, performance, tools; print\\('All modules import OK'\\)\")",
+      "Bash(python main.py --help)"
+    ]
+  }
+}
